@@ -1,7 +1,7 @@
 # Pin the base image to a digest for reproducible builds (Dependabot keeps it current):
 #   docker buildx imagetools inspect python:3.12-slim --format '{{json .Manifest.Digest}}'
 # then change the line below to: FROM python:3.12-slim@sha256:<digest>
-FROM python:3.12-slim
+FROM python:3.13-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
